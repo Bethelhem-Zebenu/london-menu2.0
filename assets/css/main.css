@@ -827,14 +827,19 @@ section, .section {
 
 
 /* Christmas Snowfall */
-.snow-container {
+
+#snow-container {
     position: fixed;
-    inset: 0;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100vh;
-    pointer-events: none;
+    height: 100dvh;
+    pointer-events: none !important;
+    touch-action: none;
     overflow: hidden;
-    z-index: 999;
+    z-index: 99999;
+    isolation: isolate;
 }
 
 .snowflake {
@@ -846,6 +851,10 @@ section, .section {
     opacity: 0.8;
     animation: snowfall linear infinite;
     text-shadow: 0 0 5px rgba(255,255,255,0.6);
+    pointer-events: none !important;
+    user-select: none;
+    touch-action: none;
+
 }
 
 @keyframes snowfall {
