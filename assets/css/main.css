@@ -780,3 +780,47 @@ section, .section {
     display: block;
   }
 }
+
+
+/* Menu Layout */
+.menu-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Desktop */
+.menu-row .portfolio-item {
+    display: flex;
+    justify-content: center;
+}
+
+/* Menu book width */
+.book-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    .menu-row {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .menu-row .portfolio-item {
+        width: 100%;
+        max-width: 350px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .book-wrapper {
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+}
